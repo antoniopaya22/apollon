@@ -1,0 +1,56 @@
+name: Reproduction report
+description: You ran the experiments, or part of them. Tell us what you got, including where it diverged.
+title: "Reproduction: "
+labels: [reproducibility]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for checking the work. A partial run, or one that did not match, is just as useful as one that did.
+        The reproduction guide is at https://antoniopaya22.github.io/apollon/experiments/reproduce/.
+  - type: textarea
+    id: scope
+    attributes:
+      label: What you reproduced
+      description: Which datasets, attacks and settings, or the synthetic demo only.
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Revision
+      description: Tag or commit you used, and how you installed it.
+      placeholder: "v0.2.0, or commit abc1234, installed with ..."
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and resources
+      description: OS, language and dependency versions (or lockfile used), CPU/GPU, memory, wall-clock time.
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Results
+      description: The numbers you got next to the ones reported, or attach the output files.
+    validations:
+      required: true
+  - type: textarea
+    id: divergence
+    attributes:
+      label: Where it diverged
+      description: Steps that failed, needed a change, or gave different numbers, and what you think explains it. Write "none" if everything matched.
+    validations:
+      required: true
+  - type: dropdown
+    id: credit
+    attributes:
+      label: Credit
+      description: May we mention this report, with your GitHub handle, in the documentation or release notes?
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true
