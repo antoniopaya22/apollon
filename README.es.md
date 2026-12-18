@@ -66,6 +66,34 @@ explica la instalación para desarrollo.
 
 ## Inicio rápido
 
+Tres caminos separados. Cada uno te dice algo distinto.
+
+**1. Verlo funcionar, con datos sintéticos (segundos, sin descargas).**
+
+```bash
+apollon demo
+```
+
+```text
+synthetic: 20 features, 3500 train (20.2% attacks), 1500 test (20.2% attacks)
+
+Apollon on synthetic traffic
+----------------------------
+accuracy             0.9587
+detection_rate       0.8086
+f1                   0.8877
+false_positive_rate  0.0033
+roc_auc              0.9026
+
+Arm selection: RF 79%, DT 1%, NB 0%, LR 19%, MLP 0%
+```
+
+Salida en un contenedor limpio `python:3.12-slim` (apollon-ids 2.0.0, commit `be43761`). Demuestra que la
+instalación funciona y que el bandido reparte las peticiones entre el conjunto de clasificadores. **No** reproduce el
+artículo: los datos son sintéticos y no hay atacante.
+
+**2. Usarlo con un conjunto de datos real.** Descarga uno de los [conjuntos admitidos](https://antoniopaya22.github.io/apollon/es/guide/datasets/) y:
+
 ```python
 from apollon import ApollonMAB
 from apollon.data import prepare
@@ -82,12 +110,15 @@ model.update(data.X_test[:100], data.y_test[:100])         # aprende de la reali
 O desde la línea de comandos:
 
 ```bash
-apollon demo                                                       # datos sintéticos, sin descargas
 apollon prepare  --dataset cic-ids2017 --raw data/CIC-IDS2017 --out data/cic17.npz
 apollon train    --data data/cic17.npz --out models/cic17.joblib
 apollon evaluate --data data/cic17.npz --model models/cic17.joblib
 apollon attack   --data data/cic17.npz --model models/cic17.joblib --attack hsja --setting direct
 ```
+
+**3. Reproducir el artículo.** Sigue [Reproducir los experimentos](https://antoniopaya22.github.io/apollon/es/experiments/reproduce/):
+conjuntos de datos, ataques y la configuración exacta. Compara tus cifras con [los resultados publicados](https://antoniopaya22.github.io/apollon/es/experiments/results/).
+Si lo ejecutas, [cuéntanos qué obtuviste](https://github.com/antoniopaya22/apollon/issues/new/choose), incluido dónde divergió.
 
 ## Características
 

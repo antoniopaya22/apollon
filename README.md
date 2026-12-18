@@ -66,6 +66,34 @@ for development installs.
 
 ## Quickstart
 
+Three separate paths. Each one tells you something different.
+
+**1. See it work, on synthetic data (seconds, no download).**
+
+```bash
+apollon demo
+```
+
+```text
+synthetic: 20 features, 3500 train (20.2% attacks), 1500 test (20.2% attacks)
+
+Apollon on synthetic traffic
+----------------------------
+accuracy             0.9587
+detection_rate       0.8086
+f1                   0.8877
+false_positive_rate  0.0033
+roc_auc              0.9026
+
+Arm selection: RF 79%, DT 1%, NB 0%, LR 19%, MLP 0%
+```
+
+Output from a clean `python:3.12-slim` container (apollon-ids 2.0.0, commit `be43761`). It shows that the
+installation works and that the bandit spreads requests across the pool. It does **not** reproduce the paper: the
+data is synthetic and there is no attacker.
+
+**2. Use it on a real dataset.** Download one of the [supported datasets](https://antoniopaya22.github.io/apollon/guide/datasets/), then:
+
 ```python
 from apollon import ApollonMAB
 from apollon.data import prepare
@@ -82,12 +110,15 @@ model.update(data.X_test[:100], data.y_test[:100])         # learn from analyst 
 Or from the command line:
 
 ```bash
-apollon demo                                                       # synthetic data, no download
 apollon prepare  --dataset cic-ids2017 --raw data/CIC-IDS2017 --out data/cic17.npz
 apollon train    --data data/cic17.npz --out models/cic17.joblib
 apollon evaluate --data data/cic17.npz --model models/cic17.joblib
 apollon attack   --data data/cic17.npz --model models/cic17.joblib --attack hsja --setting direct
 ```
+
+**3. Reproduce the paper.** Follow [Reproduce the experiments](https://antoniopaya22.github.io/apollon/experiments/reproduce/):
+datasets, attacks and the exact settings. Compare your numbers with [the reported results](https://antoniopaya22.github.io/apollon/experiments/results/).
+If you run it, please [tell us what you got](https://github.com/antoniopaya22/apollon/issues/new/choose), including where it diverged.
 
 ## Features
 
