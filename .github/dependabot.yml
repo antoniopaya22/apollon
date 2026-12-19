@@ -4,6 +4,10 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    # One pull request for all actions: separate ones conflict in the same files.
+    groups:
+      actions:
+        patterns: ["*"]
   - package-ecosystem: pip
     directory: /
     schedule:
@@ -11,3 +15,6 @@ updates:
     # research/requirements.txt pins the environment of the paper on purpose.
     exclude-paths:
       - "research/**"
+    groups:
+      python:
+        patterns: ["*"]
