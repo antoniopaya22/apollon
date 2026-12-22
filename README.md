@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://doi.org/10.1016/j.cose.2023.103546"><img src="https://img.shields.io/badge/DOI-10.1016%2Fj.cose.2023.103546-0E7490" alt="DOI"></a>
   <a href="https://doi.org/10.1016/j.cose.2023.103546"><img src="https://img.shields.io/badge/Computers%20%26%20Security-vol.%20136%20(2024)-4D7C0F" alt="Journal"></a>
+  <a href="https://doi.org/10.5281/zenodo.25534215"><img src="https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25534215-1682D4" alt="Zenodo"></a>
   <a href="https://github.com/antoniopaya22/apollon/actions/workflows/ci.yml"><img src="https://github.com/antoniopaya22/apollon/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://antoniopaya22.github.io/apollon/"><img src="https://img.shields.io/badge/docs-online-3F51B5" alt="Documentation"></a>
   <img src="https://img.shields.io/badge/python-3.10%20|%203.11%20|%203.12%20|%203.13-3776AB?logo=python&logoColor=white" alt="Python">
@@ -164,6 +165,9 @@ If you use Apollon in your research, please cite:
   doi     = {10.1016/j.cose.2023.103546}
 }
 ```
+
+To cite the software itself, use its Zenodo DOI, which always points to the latest version:
+[10.5281/zenodo.25534215](https://doi.org/10.5281/zenodo.25534215).
 
 ## Contributing
 
