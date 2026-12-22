@@ -1,6 +1,9 @@
 ---
 template: home.html
 title: Apollon
+seo_title: "Apollon: defending IDS against adversarial machine learning"
+seo_title_es: "Apollon: defensa de IDS frente a machine learning adversarial"
+description_es: "Un sistema de defensa robusto frente a ataques de aprendizaje automático adversario en sistemas de detección de intrusiones."
 hide:
   - navigation
   - toc
