@@ -6,12 +6,19 @@ All notable changes to this project are documented here. The format follows
 
 ## Unreleased
 
+## 2.0.1 - 2026-12-22
+
 ### Added
 
 - Documentation site: animated landing page (GSAP), interactive Thompson sampler, figures
   of the preprocessing pipeline and of the attack settings.
 - English and Spanish versions of the website (`/es/`) and of the README.
 - Product-style header and theme for the documentation pages.
+- Metadata for archiving releases on Zenodo.
+
+### Changed
+
+- The software has its own title in `CITATION.cff`, different from the title of the article.
 
 ## 2.0.0 - 2026-11-13
 
