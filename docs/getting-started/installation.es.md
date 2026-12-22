@@ -52,3 +52,9 @@ $ apollon demo
     Los notebooks de [`research/`](https://github.com/antoniopaya22/apollon/tree/main/research)
     se escribieron con las versiones fijadas en `research/requirements.txt` (Python 3.10,
     scikit-learn 1.2). El paquete en sí funciona con las versiones actuales.
+
+!!! warning "Versiones antiguas con vulnerabilidades conocidas"
+    `research/requirements.txt` conserva esas versiones para reproducir el artículo, y algunas
+    tienen vulnerabilidades críticas. Instálalo solo en un entorno separado y no cargues
+    modelos de fuentes que no sean de confianza. Consulta la
+    [política de seguridad](https://github.com/antoniopaya22/apollon/blob/main/SECURITY.md).

@@ -1,3 +1,4 @@
+# Versions used for the paper, some with known vulnerabilities. Use a separate environment: see SECURITY.md.
 gretel_synthetics==0.20.0
 keras==2.11.0
 matplotlib==3.6.2
