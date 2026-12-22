@@ -9,6 +9,10 @@ version: 2.0.1
 date-released: "2026-12-22"
 url: "https://antoniopaya22.github.io/apollon/"
 repository-code: "https://github.com/antoniopaya22/apollon"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25534215"
+    description: "All versions of the software on Zenodo"
 authors:
   - family-names: "Payá"
     given-names: "Antonio"
