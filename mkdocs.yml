@@ -4,7 +4,10 @@ site_url: https://antoniopaya22.github.io/apollon/
 repo_url: https://github.com/antoniopaya22/apollon
 repo_name: antoniopaya22/apollon
 edit_uri: edit/main/docs/
-copyright: Copyright &copy; 2023–2026 Antonio Payá González, Sergio Arroni del Riego, Vicente García-Díaz, Alberto Gómez · Apache 2.0
+copyright: Copyright &copy; 2023–2026 <a href="https://antoniopaya22.github.io/">Antonio Payá González</a>, Sergio Arroni del Riego, Vicente García-Díaz, Alberto Gómez · Apache 2.0
+
+hooks:
+  - overrides/seo.py
 
 theme:
   name: material
