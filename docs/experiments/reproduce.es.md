@@ -54,6 +54,10 @@ jupyter lab mab.ipynb                # Apollon on the prepared data
 jupyter lab attacks/zoo.ipynb attacks/hotskipjump.ipynb   # adversarial evaluation
 ```
 
+!!! warning "Aviso"
+    `research/requirements.txt` fija versiones antiguas con vulnerabilidades conocidas.
+    Instálalo solo en un entorno separado.
+
 `main.py` espera los ficheros CSV de CIC-IDS2017 en `research/shared/data/CIC_2017/`;
 establece `load_dataset = False` la primera vez para que los ficheros originales se
 preprocesen y se guarden.

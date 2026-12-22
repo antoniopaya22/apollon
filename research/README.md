@@ -27,6 +27,11 @@ python main.py                             # set load_dataset = False the first 
 jupyter lab mab.ipynb
 ```
 
+> [!WARNING]
+> `requirements.txt` pins old versions with known vulnerabilities, some critical, to reproduce
+> the paper. Install it only in a separate environment, and do not load model files from
+> sources you do not trust. See the [security policy](../SECURITY.md).
+
 Place the CIC-IDS2017 CSV files under `research/shared/data/CIC_2017/`. Run the notebooks
 from this folder so that `MAB/`, `attacks/`, `datasets/` and `shared/` are importable.
 
