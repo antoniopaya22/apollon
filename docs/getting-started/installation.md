@@ -44,7 +44,7 @@ pytest                       # runs in a few seconds on synthetic data
 
 ```console
 $ apollon --version
-apollon 2.0.0
+apollon 2.0.1
 $ apollon demo
 ```
 

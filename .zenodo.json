@@ -1,0 +1,43 @@
+{
+  "title": "Apollon: robust intrusion detection with a multi-armed bandit over classifiers (software)",
+  "description": "Python package that defends intrusion detection systems against adversarial machine learning: a multi-armed bandit with Thompson sampling chooses, for each request, which classifier of a pool answers. It includes the loaders, the attacks, the metrics, a command line interface and the original scripts and notebooks of the article published in Computers & Security (2024).",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Payá González, Antonio",
+      "orcid": "0000-0003-3733-3805"
+    },
+    {
+      "name": "Arroni, Sergio",
+      "orcid": "0000-0002-4907-8576"
+    },
+    {
+      "name": "García-Díaz, Vicente",
+      "orcid": "0000-0003-2037-8548"
+    },
+    {
+      "name": "Gómez, Alberto",
+      "orcid": "0000-0003-3570-4043"
+    }
+  ],
+  "license": "apache-2.0",
+  "keywords": [
+    "adversarial machine learning",
+    "intrusion detection systems",
+    "cybersecurity"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.cose.2023.103546",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://antoniopaya22.github.io/apollon/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ]
+}

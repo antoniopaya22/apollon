@@ -1,10 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the article below."
-title: "Apollon: A robust defense system against Adversarial Machine Learning attacks in Intrusion Detection Systems"
+title: "Apollon: robust intrusion detection with a multi-armed bandit over classifiers (software)"
+abstract: >-
+  Python package that defends intrusion detection systems against adversarial machine learning: a multi-armed bandit with Thompson sampling chooses, for each request, which classifier of a pool answers. It includes the loaders, the attacks, the metrics, a command line interface and the original scripts and notebooks of the article published in Computers & Security (2024).
 type: software
 license: Apache-2.0
-version: 2.0.0
-date-released: "2026-11-13"
+version: 2.0.1
+date-released: "2026-12-22"
 url: "https://antoniopaya22.github.io/apollon/"
 repository-code: "https://github.com/antoniopaya22/apollon"
 authors:

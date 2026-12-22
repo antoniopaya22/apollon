@@ -12,7 +12,7 @@ Security 136, 103546 (2024). https://doi.org/10.1016/j.cose.2023.103546
 from apollon.mab import ApollonMAB, load_model, save_model
 from apollon.pool import ARMS, DEFAULT_POOL, default_arms, make_arm, make_pool
 
-__version__ = "2.0.0"
+__version__ = "2.0.1"
 
 __all__ = [
     "ARMS",
