@@ -1,7 +1,7 @@
 # Experimentos
 
-El artículo evalúa Apollon con tres conjuntos de datos públicos, frente a ataques adversarios
-de caja negra, y lo compara con los clasificadores de su conjunto usados por separado.
+El artículo evalúa Apollon con tres conjuntos de datos públicos, frente a ataques
+adversarios, y lo compara con los clasificadores de su conjunto usados por separado.
 
 ## Configuración
 
@@ -13,7 +13,7 @@ de caja negra, y lo compara con los clasificadores de su conjunto usados por sep
 | **Conjunto de clasificadores** | Random Forest, Decision Tree, Gaussian NB, Logistic Regression, MLP |
 | **Clústeres** | 2 (K-Means) |
 | **Referencias de comparación** | cada clasificador del conjunto por separado |
-| **Ataques** | ZOO y HopSkipJump, dirigidos a benigno, 100 iteraciones, características funcionales fijas |
+| **Ataques** | ZOO y HopSkipJump, dirigidos a benigno, 100 iteraciones; W-GAN, que genera el tráfico con una red generativa. Características funcionales fijas |
 | **Métricas** | exactitud, tasa de detección, F1, ROC AUC ([definiciones](../guide/training.md#evaluación)) |
 | **Semilla** | 0 para las particiones, los modelos y las extracciones de Thompson |
 
@@ -22,7 +22,7 @@ de caja negra, y lo compara con los clasificadores de su conjunto usados por sep
 1. **Detección en tráfico ordinario.** ¿Seleccionar clasificadores con muestreo de Thompson
    mantiene el rendimiento de detección de los mejores clasificadores del conjunto?
 2. **Robustez frente a ejemplos adversarios.** ¿Cuántos ejemplos adversarios generados con
-   ZOO y HopSkipJump sigue detectando Apollon, en comparación con los clasificadores
+   ZOO, HopSkipJump y W-GAN sigue detectando Apollon, en comparación con los clasificadores
    individuales?
 
 Las respuestas, con todas las cifras, están en el

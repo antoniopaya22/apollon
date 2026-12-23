@@ -67,7 +67,7 @@ preprocesen y se guarden.
 | `research/mab.ipynb` | Apollon (muestreo de Thompson por clúster) sobre un conjunto de datos preparado, mezcla de brazos y métricas |
 | `research/attacks/zoo.ipynb` | ZOO contra los clasificadores individuales y contra Apollon |
 | `research/attacks/hotskipjump.ipynb` | HopSkipJump contra los clasificadores individuales y contra Apollon |
-| `research/attacks/gan.ipynb` | Ejemplos adversarios generativos |
+| `research/attacks/gan.ipynb` | W-GAN: ejemplos adversarios creados con una red generativa. El paquete no incluye este ataque |
 
 ## Hardware y tiempo
 
