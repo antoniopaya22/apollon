@@ -1,6 +1,6 @@
 # Experiments
 
-The paper evaluates Apollon on three public datasets, against black-box adversarial
+The paper evaluates Apollon on three public datasets, against adversarial
 attacks, and compares it with the classifiers of its pool used alone.
 
 ## Setup
@@ -13,7 +13,7 @@ attacks, and compares it with the classifiers of its pool used alone.
 | **Pool** | Random Forest, Decision Tree, Gaussian NB, Logistic Regression, MLP |
 | **Clusters** | 2 (K-Means) |
 | **Baselines** | each classifier of the pool alone |
-| **Attacks** | ZOO and HopSkipJump, targeted to benign, 100 iterations, functional features fixed |
+| **Attacks** | ZOO and HopSkipJump, targeted to benign, 100 iterations; W-GAN, which generates the traffic with a generative network. Functional features fixed |
 | **Metrics** | accuracy, detection rate, F1, ROC AUC ([definitions](../guide/training.md#evaluation)) |
 | **Seed** | 0 for splits, models and Thompson draws |
 
@@ -22,7 +22,7 @@ attacks, and compares it with the classifiers of its pool used alone.
 1. **Detection on ordinary traffic.** Does selecting classifiers with Thompson sampling
    keep the detection performance of the best classifiers of the pool?
 2. **Robustness to adversarial examples.** How many adversarial examples crafted with
-   ZOO and HopSkipJump does Apollon still detect, compared with the single classifiers?
+   ZOO, HopSkipJump and W-GAN does Apollon still detect, compared with the single classifiers?
 
 The answers, with all the numbers, are in the
 [paper](https://doi.org/10.1016/j.cose.2023.103546). The next pages explain how to

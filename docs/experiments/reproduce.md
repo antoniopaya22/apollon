@@ -66,7 +66,7 @@ set `load_dataset = False` the first time so the raw files are preprocessed and 
 | `research/mab.ipynb` | Apollon (per-cluster Thompson sampling) on a prepared dataset, arm mix and metrics |
 | `research/attacks/zoo.ipynb` | ZOO against the single classifiers and against Apollon |
 | `research/attacks/hotskipjump.ipynb` | HopSkipJump against the single classifiers and against Apollon |
-| `research/attacks/gan.ipynb` | Generative adversarial examples |
+| `research/attacks/gan.ipynb` | W-GAN: adversarial examples made with a generative network. The package does not include this attack |
 
 ## Hardware and time
 
