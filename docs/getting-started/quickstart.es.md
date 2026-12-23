@@ -21,7 +21,7 @@ La última línea muestra la *mezcla de brazos*: la proporción de peticiones qu
 clasificador. Los mejores clasificadores responden con más frecuencia, pero todos conservan
 alguna probabilidad de responder. `ApollonMAB(prior_strength=...)` mantiene una mezcla más
 variada (consulta
-[Cómo funciona Apollon](../guide/how-it-works.md#exploración-y-mezcla-de-brazos)).
+[Cómo funciona Apollon](../guide/how-it-works.md#exploracion-y-mezcla-de-brazos)).
 
 ## 2. En Python
 

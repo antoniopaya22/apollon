@@ -14,7 +14,7 @@ adversarios, y lo compara con los clasificadores de su conjunto usados por separ
 | **Clústeres** | 2 (K-Means) |
 | **Referencias de comparación** | cada clasificador del conjunto por separado |
 | **Ataques** | ZOO y HopSkipJump, dirigidos a benigno, 100 iteraciones; W-GAN, que genera el tráfico con una red generativa. Características funcionales fijas |
-| **Métricas** | exactitud, tasa de detección, F1, ROC AUC ([definiciones](../guide/training.md#evaluación)) |
+| **Métricas** | exactitud, tasa de detección, F1, ROC AUC ([definiciones](../guide/training.md#evaluacion)) |
 | **Semilla** | 0 para las particiones, los modelos y las extracciones de Thompson |
 
 ## Preguntas
